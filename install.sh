@@ -19,18 +19,15 @@ sudo pacman -Syu --needed man-db man-pages texinfo
 sudo pacman -Syu --needed wget curl unzip openssh nmap openbsd-netcat
 sudo pacman -Syu --needed btop htop nvtop speedtest-cli
 
-# AUR Helper
+# Rust
 sudo pacman -Syu --needed rustup
 rustup default stable
-makepkg -siD git/paru
-bash -c 'cd git/paru && git clean -df'
 
 # Audio
 sudo pacman -Syu --needed pipewire pipewire-audio pipewire-jack pipewire-pulse wireplumber pulsemixer
 
 # Audio Input Processing
-sudo pacman -Syu --needed easyeffects lsp-plugins qtractor rnnoise calf
-paru -Sua libdeep_filter_ladspa-git
+sudo pacman -Syu --needed easyeffects lsp-plugins qtractor rnnoise calf deepfilternet-ladspa
 
 # Bluetooth
 sudo pacman -Syu --needed bluetui
@@ -41,8 +38,9 @@ sudo pacman -Syu --needed gnu-free-fonts noto-fonts noto-fonts-cjk noto-fonts-em
 # IMF for typing in other languages + IME for typing in Japanese
 sudo pacman -Syu --needed fcitx5 fcitx5-mozc
 
-# GUI Applications
+# GUI Applications + GTK Theming
 sudo pacman -Syu --needed alacritty mpv firefox chromium
+sudo pacman -Syu --needed adw-gtk-theme
 
 # Firefox Setup
 xdg-settings set default-web-browser firefox.desktop
@@ -57,10 +55,16 @@ ln -srv ./submodules/BetterFox/user.js ~/.config/mozilla/firefox/*.default-relea
 sudo pacman -Syu --needed gnome gnome-tweaks gnome-browser-connector dconf-editor file-roller
 
 echo "Configuring GNOME..."
+echo "Setting theme..."
+gsettings set org.gnome.desktop.interface gtk-theme 'adw-gtk3'
+gsettings set org.gnome.desktop.interface color-scheme 'default'
+
 echo "Removing close button..."
 gsettings set org.gnome.desktop.wm.preferences button-layout appmenu
+
 echo "Disabling bell..."
 gsettings set org.gnome.Console audible-bell false
+
 echo "Setting keybinds..."
 gsettings set org.gnome.desktop.wm.keybindings close "['<Super>q']"
 gsettings set org.gnome.settings-daemon.plugins.media-keys home "['<Super>e']"
@@ -94,6 +98,6 @@ sudo pacman -Syu --needed playerctl brightnessctl wl-clipboard # CLI Tools
 sudo pacman -Syu --needed awww # Backround
 sudo pacman -Syu --needed polkit-gnome xwayland-satellite # Polkit + XWayland
 sudo pacman -Syu --needed xdg-desktop-portal-gtk xdg-desktop-port-gnome gnome-keyring # Desktop portal and secrets management
-paru -S bemoji # Emojis
+makepkg -siD submodules/bemoji && bash -c 'cd submodules/bemoji && git clean -df' # Emojis
 
 sudo systemctl enable --now gdm

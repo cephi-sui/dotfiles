@@ -22,3 +22,6 @@
 [submodule "submodules/Betterfox"]
 	path = submodules/Betterfox
 	url = https://github.com/cephi-sui/Betterfox
+[submodule "submodules/bemoji"]
+	path = submodules/bemoji
+	url = https://aur.archlinux.org/bemoji.git
