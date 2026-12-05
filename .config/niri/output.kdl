@@ -1,0 +1,31 @@
+// You can configure outputs by their name, which you can find
+// by running `niri msg outputs` while inside a niri instance.
+// Find more information on the wiki:
+// https://yalter.github.io/niri/Configuration:-Outputs
+output "Virtual-1" {
+    // off
+
+    focus-at-startup
+
+    mode "1920x1080"
+    scale 1
+    transform "normal"
+    position x=0 y=0
+}
+
+output "HDMI-A-1" {
+    off
+
+    mode "1920x1080"
+    scale 1
+    transform "90"
+    position x=-1080 y=-360
+
+    // This monitor is in portrait mode, so override layouts to make it useable.
+    // Change to the vertical layout option if the option is added:
+    // https://github.com/niri-wm/niri/issues/1071
+    layout {
+        default-column-width { proportion 0.75; }
+    }
+}
+

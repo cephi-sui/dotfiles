@@ -1,0 +1,49 @@
+// Input device configuration.
+// Find the full list of options on the wiki:
+// https://yalter.github.io/niri/Configuration:-Input
+input {
+    warp-mouse-to-focus mode="center-xy"
+
+    focus-follows-mouse max-scroll-amount="100%"
+
+    // Switching to the same workspace will switch to the previous workspace.
+    workspace-auto-back-and-forth
+
+    keyboard {
+        xkb { }
+
+        // Enable numlock on startup.
+        numlock
+    }
+
+    touchpad {
+        // off
+
+        // Click
+        tap                         // tap-to-click
+        click-method "clickfinger"  // click anywhere
+
+        // disable-when-typing
+        // dwt
+
+        // disable-when-trackpointing
+        // dwtp
+
+        // Scroll
+        natural-scroll
+        scroll-method "two-finger"
+
+        // Pointer Acceleration
+        accel-speed 0.0
+        accel-profile "adaptive"
+
+    }
+
+    mouse {
+        // off
+
+        // Pointer Acceleration (None)
+        accel-speed 0.0
+        accel-profile "flat"
+    }
+}

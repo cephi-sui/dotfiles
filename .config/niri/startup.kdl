@@ -1,0 +1,12 @@
+// Polkit Agent
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
+
+// Input Method
+spawn-at-startup "fcitx5"
+
+// Wallpaper
+spawn-at-startup "awww-daemon"
+
+// Audio Input Filtering
+spawn-at-startup "easyeffects --service-mode"
+
