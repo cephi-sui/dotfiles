@@ -1,3 +1,9 @@
+# Cephi's Niri Config
+
+## Wallpapers
+`tell_tell_you.webp` is an edit of [鎖那's (sana) テルテルユー (tell tell u)](https://youtu.be/wYlWYR5vagI). <br/>
+All credit for art and animation goes to 鎖那.
+
 ## Notes
 ### GTK Theming
 Set theme to dark in settings and adw-gtk3-dark in tweaks
