@@ -1,8 +1,7 @@
 # Cephi's Niri Config
 
 ## Wallpapers
-`tell_tell_you.webp` is an edit of [鎖那's (sana) テルテルユー (tell tell u)](https://youtu.be/wYlWYR5vagI). <br/>
-All credit for art and animation goes to 鎖那.
+* [tell_tell_you.webp](./Pictures/Wallpapers/tell_tell_you.webp) - An edit of [鎖那 - テルテルユー (sana - tell tell u)](https://youtu.be/wYlWYR5vagI). All credit for art and animation goes to [鎖那](https://www.youtube.com/channel/UC0D-9mI0XntQUhMdUzqiqJw).
 
 ## Notes
 ### GTK Theming
