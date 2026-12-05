@@ -1,5 +1,5 @@
 [general]
-import = ["./catppuccin-latte.toml"]
+import = ["./catppuccin-alacritty/catppuccin-latte.toml"]
 
 [window]
 padding = { x = 5, y = 5 }

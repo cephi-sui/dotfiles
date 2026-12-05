@@ -131,7 +131,7 @@ layout {
 
         width 4
 
-        active-color "#04a5e5"
+        active-color "#dc8a78"
 
         // The focus ring only draws around the active window, so the only place
         // where you can see its inactive-color is on other monitors.
