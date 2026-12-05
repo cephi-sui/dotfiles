@@ -291,7 +291,7 @@ binds {
     Mod+O           repeat=false           { toggle-overview; }
 
     // Screenshots
-    Mod+Shift+S { screenshot; }
+    Mod+Shift+S { screenshot; } // Ctrl+C copies without writing to disk.
     Mod+Print   { screenshot-window write-to-disk=false; }
     Print       { screenshot-screen write-to-disk=false; }
 
@@ -302,7 +302,7 @@ binds {
     }
     Mod+E      hotkey-overlay-title="Files"        { spawn "nautilus" "-w"; }
     Mod+Period hotkey-overlay-title="Emoji Picker" {
-        spawn-sh "killall fuzzel || BEMOJI_PICKER_CMD='fuzzel -d' bemoji -t -c"
+        spawn-sh "killall fuzzel || BEMOJI_PICKER_CMD='fuzzel -d' bemoji --type --clip --hist-limit 10"
     }
     //Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
     //Super+Shift+Q hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
