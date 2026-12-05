@@ -55,6 +55,15 @@ Scope {
             font.pointSize: 10
 
             text: Qt.formatDateTime(clock.date, "⸻ yyyy/MM/dd hh:mm ⸻")
+            // color: "#7E4E66"
+            // color: "#5e6073"
+            color: "#655f6c"
+        }
+
+        Text {
+            text: "󰤯 󰤟 󰤢 󰤥 󰤨"
+
+            font.family: "Monofur"
         }
     }
 
