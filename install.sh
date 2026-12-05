@@ -92,8 +92,9 @@ gnome-extensions enable launch-new-instance@gnome-shell-extensions.gcampax.githu
 
 # Niri
 sudo pacman -Syu --needed niri
+sudo pacman -Syu --needed wl-clipboard wtype # Wayland Clipboard Tools
 sudo pacman -Syu --needed fuzzel # Launcher
-sudo pacman -Syu --needed playerctl brightnessctl wl-clipboard # CLI Tools
+sudo pacman -Syu --needed playerctl brightnessctl # CLI Tools
 #sudo pacman -Syu mako swaybg swaylock
 sudo pacman -Syu --needed awww # Backround
 sudo pacman -Syu --needed polkit-gnome xwayland-satellite # Polkit + XWayland
