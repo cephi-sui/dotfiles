@@ -4,9 +4,9 @@ spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 // Input Method
 spawn-at-startup "fcitx5"
 
-// Wallpaper
+// Wallpaper Daemon
+// - If no wallpaper is cached, requires `awww img`.
 spawn-at-startup "awww-daemon"
 
 // Audio Input Filtering
-spawn-at-startup "easyeffects --service-mode"
-
+spawn-at-startup "easyeffects --hide-window"
